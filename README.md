@@ -22,4 +22,7 @@
 
 ---
 
-📲 **تحميل التطبيق / Download:** https://rowa-quran.web.app/download
+## 📲 التحميل / Download
+
+- **أندرويد (تحميل مباشر) / Android (direct download):** https://github.com/Ahmedalfaky95/rowa-app/releases/latest/download/rowa.apk
+- **نسخة الويب (للآيفون والكمبيوتر) / Web version (iPhone & desktop):** https://rowa-quran.web.app
